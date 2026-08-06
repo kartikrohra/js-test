@@ -37,33 +37,27 @@ function loginUserMessage(username = "sam"){
 // console.log(loginUserMessage("hitesh"))
 // console.log(loginUserMessage("hitesh"))
 
-
-function calculateCartPrice(val1, val2, ...num1){
+function calcuatecartprice(...num1){
     return num1
 }
-
-// console.log(calculateCartPrice(200, 400, 500, 2000))
-
+console.log(calcuatecartprice(200,300,500))
 const user = {
-    username: "hitesh",
-    prices: 199
+    username : "sanvikaran",
+    pass: 123,
+    birthdate : "12 April 2007"
 }
 
-function handleObject(anyobject){
-    console.log(`Username is ${anyobject.username} and price is ${anyobject.price}`);
+function handleobject(user) {
+    console.log(`my username is ${user.username} and my pass is ${user.pass} and my birthdate is ${user.birthdate}`);
+    
+}
+handleobject(user);
+
+const myarray = [200,400,600]
+
+function returnSecondvalue(getarray){
+    return getarray[1]
+
 }
 
-// handleObject(user)
-handleObject({
-    username: "sam",
-    price: 399
-})
-
-const myNewArray = [200, 400, 100, 600]
-
-function returnSecondValue(getArray){
-    return getArray[1]
-}
-
-// console.log(returnSecondValue(myNewArray));
-console.log(returnSecondValue([200, 400, 500, 1000]))
+console.log(returnSecondvalue(myarray));
